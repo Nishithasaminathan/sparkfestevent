@@ -1,0 +1,11 @@
+a {
+  color:pink;
+}
+p,h2{
+padding: 10px;
+
+}
+.event-image{
+    width: 520px;
+    height:320px;
+}
